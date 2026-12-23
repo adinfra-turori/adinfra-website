@@ -181,3 +181,36 @@ button,
 .hero {
   background: #f7f5f0 !important;
 }
+/* MOBILE HEADER RESPONSIVE FIX */
+@media (max-width: 600px) {
+  .topbar {
+    padding: 10px 4% !important;
+    gap: 8px !important;
+  }
+
+  .brand {
+    gap: 8px !important;
+    min-width: 0 !important;
+    flex: 1 !important;
+  }
+
+  .brand img {
+    width: 48px !important;
+    height: 48px !important;
+  }
+
+  .brand b {
+    font-size: 18px !important;
+    line-height: 1.15 !important;
+    letter-spacing: 0.3px !important;
+  }
+
+  .brand span {
+    font-size: 8px !important;
+    letter-spacing: 1.5px !important;
+  }
+
+  .topbar button {
+    flex-shrink: 0 !important;
+  }
+}
