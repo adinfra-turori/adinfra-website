@@ -67,7 +67,36 @@ html[lang="mr"] .about-english {
 html[lang="mr"] .about-marathi {
   display: block;
 }  
-</style>
+.about-leadership {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 25px;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+.leader-card {
+  width: 180px;
+}
+
+.leader-card img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+@media (max-width: 600px) {
+  .leader-card {
+    width: 130px;
+  }
+
+  .leader-card img {
+    width: 90px;
+    height: 90px;
+  }
+}</style>
 </head>
 <body>
 
