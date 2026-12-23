@@ -1,44 +1,138 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="mr">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="AD Infrastructure and Design Services – Planning, design, 3D elevation and construction services in Turori, Omerga, Dharashiv.">
-  <title>AD Infrastructure and Design Services</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="AD Infrastructure and Design Services - Planning, Design, 3D Elevation and Construction">
+<title>AD Infrastructure | Design & Construction</title>
+<link rel="stylesheet" href="style.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,'Noto Sans Devanagari',sans-serif;background:#fff;color:#263238;line-height:1.6}
+header{background:#fff;display:flex;align-items:center;justify-content:space-between;padding:12px 5%;box-shadow:0 2px 12px #0001;position:sticky;top:0;z-index:10;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#263238}
+.brand img{width:65px;height:65px;object-fit:contain}
+.brand strong{font-size:21px;display:block}
+.brand small{color:#e85d18;letter-spacing:2px;font-weight:bold}
+nav{display:flex;gap:15px;flex-wrap:wrap}
+nav a{color:#263238;text-decoration:none;font-size:13px;font-weight:bold}
+nav a:hover{color:#e85d18}
+.hero{min-height:510px;padding:100px 8%;display:flex;align-items:center;background:linear-gradient(110deg,#fff8f0,#f0f2f3)}
+.hero-content{max-width:720px}
+.eyebrow{color:#e85d18;font-weight:bold;letter-spacing:2px}
+h1{font-size:clamp(35px,5vw,58px);line-height:1.2;margin:18px 0;color:#263746}
+.hero p{font-size:18px;color:#53616b}
+.btn{display:inline-block;margin-top:25px;background:#e85d18;color:white;padding:13px 25px;border-radius:5px;text-decoration:none;font-weight:bold}
+section{padding:75px 8%;scroll-margin-top:100px}
+.section-title{text-align:center;margin-bottom:35px}
+.section-title h2{font-size:32px;color:#263746}
+.section-title p{color:#e85d18;font-weight:bold}
+.about{background:#fff8f0}
+.services-grid,.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.service,.project{padding:25px;background:#fff;border:1px solid #eee;border-radius:10px;box-shadow:0 4px 15px #00008}
+.service h3{color:#e85d18;margin-bottom:8px}
+.project{min-height:130px;text-align:center;display:flex;align-items:center;justify-content:center;font-weight:bold}
+.gallery{background:#f5f6f7}
+.gallery-note{text-align:center;color:#65727b}
+.career{text-align:center;background:#fff8f0}
+.contact{text-align:center}
+footer{background:#263238;color:white;text-align:center;padding:25px}
+@media(max-width:850px){
+header{justify-content:center}
+nav{justify-content:center;margin-top:12px;gap:10px}
+nav a{font-size:12px}
+.hero{padding:75px 7%;min-height:420px}
+.services-grid,.project-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:500px){
+.brand strong{font-size:17px}
+.brand img{width:52px;height:52px}
+.services-grid,.project-grid{grid-template-columns:1fr}
+section{padding:55px 6%}
+}
+</style>
 </head>
 <body>
-<header class="topbar"><a class="brand" href="#home"><img src="assets/Logo%20(2).png" alt="AD Infrastructure logo"><span><b>AD INFRASTRUCTURE</b><small>AND DESIGN SERVICES</small></span></a><nav><a href="#home" data-en="Home" data-mr="मुख्यपृष्ठ">मुख्यपृष्ठ</a><a href="#about" data-en="About" data-mr="आमच्याबद्दल">आमच्याबद्दल</a><a href="#services" data-en="Services" data-mr="सेवा">सेवा</a><a href="#projects" data-en="Projects" data-mr="प्रोजेक्ट्स">प्रोजेक्ट्स</a><a href="#contact" data-en="Contact" data-mr="संपर्क">संपर्क</a></nav><button id="lang" class="lang">EN</button><button class="menu" id="menu" aria-label="Open menu">☰</button></header>
 
-<section class="hero" id="home"><div class="hero-copy"><p class="eyebrow" data-en="PLAN · DESIGN · BUILD · DELIVER" data-mr="नियोजन · डिझाईन · बांधकाम · सुपूर्दगी">नियोजन · डिझाईन · बांधकाम · सुपूर्दगी</p><h1 data-en="Your Dream Home. Built with Confidence." data-mr="तुमच्या स्वप्नातलं घर…\nविश्वासाने साकारलेलं!">तुमच्या स्वप्नातलं घर…<br>विश्वासाने साकारलेलं!</h1><p class="lead" data-en="From the first plan to the final finish, we bring your ideas to life with thoughtful design and dependable construction." data-mr="तुमच्या जागेत, तुमच्या आवडीच्या प्लॅनप्रमाणे — प्लॅनिंगपासून ते बांधकाम पूर्ण होईपर्यंत एकाच ठिकाणी संपूर्ण सेवा.">तुमच्या जागेत, तुमच्या आवडीच्या प्लॅनप्रमाणे — प्लॅनिंगपासून ते बांधकाम पूर्ण होईपर्यंत एकाच ठिकाणी संपूर्ण सेवा.</p><div class="actions"><a class="btn primary" href="https://wa.me/919922358734" target="_blank" rel="noopener" data-en="Discuss your project" data-mr="प्रोजेक्टबद्दल चर्चा करा">प्रोजेक्टबद्दल चर्चा करा</a><a class="btn outline" href="#projects" data-en="View projects" data-mr="प्रोजेक्ट्स पहा">प्रोजेक्ट्स पहा</a></div><div class="hero-note">तुमच्या स्वप्नांतल घर, तुमच्या जागेत तुमच्या आवडीच्या प्लॅनप्रमाणे</div></div><div class="hero-image"><img src="assets/project-showcase.png" alt="AD Infrastructure residential construction showcase"></div></section>
-<section class="trust"><div><strong>PLAN</strong><span>Thoughtful planning</span></div><div><strong>DESIGN</strong><span>Practical design</span></div><div><strong>BUILD</strong><span>Quality construction</span></div><div><strong>DELIVER</strong><span>Project coordination</span></div></section>
-<section class="section about" id="about"><div class="section-head"><p class="eyebrow">WHO WE ARE</p><h2 data-en="Building ideas into reality" data-mr="कल्पनेतून प्रत्यक्ष घरापर्यंत">कल्पनेतून प्रत्यक्ष घरापर्यंत</h2></div><p class="about-text" data-en="AD Infrastructure and Design Services provides planning, architectural design and construction solutions for residential and commercial projects. We focus on clear communication, practical planning and quality execution." data-mr="AD Infrastructure and Design Services ही निवासी व व्यावसायिक बांधकामांसाठी प्लॅनिंग, डिझाईन आणि बांधकाम सेवा देणारी संस्था आहे. योग्य नियोजन, स्पष्ट संवाद आणि दर्जेदार काम यांना आम्ही प्राधान्य देतो.">AD Infrastructure and Design Services ही निवासी व व्यावसायिक बांधकामांसाठी प्लॅनिंग, डिझाईन आणि बांधकाम सेवा देणारी संस्था आहे. योग्य नियोजन, स्पष्ट संवाद आणि दर्जेदार काम यांना आम्ही प्राधान्य देतो.</p><div class="owners"><div><span class="owner-mark">RL</span><b>Mr. Rahul Dnyaneshwar Lugade</b><small>Reg. Civil Engineer</small></div><div><span class="owner-mark">SL</span><b>Mrs. Shital Rahul Lugade</b><small>Reg. Civil Engineer</small></div></div></section>
-<section class="section services" id="services"><div class="section-head"><p class="eyebrow">WHAT WE DO</p><h2 data-en="Our Services" data-mr="आमच्या सेवा">आमच्या सेवा</h2><p data-en="Integrated support for your building project." data-mr="तुमच्या बांधकाम प्रोजेक्टसाठी आवश्यक सेवा एकाच ठिकाणी.">तुमच्या बांधकाम प्रोजेक्टसाठी आवश्यक सेवा एकाच ठिकाणी.</p></div><div class="service-grid">
-<article class="service"><i>⌂</i><h3 data-en="Planning & Design" data-mr="प्लॅनिंग व डिझाईन">प्लॅनिंग व डिझाईन</h3><p data-en="Residential and commercial building plans." data-mr="निवासी व व्यावसायिक इमारतींचे नकाशे.">निवासी व व्यावसायिक इमारतींचे नकाशे.</p></article>
-<article class="service"><i>▱</i><h3 data-en="3D Elevation" data-mr="3D इलेव्हेशन">3D इलेव्हेशन</h3><p data-en="Modern exterior concepts and visualizations." data-mr="आधुनिक बाह्य डिझाईन व 3D व्हिज्युअलायझेशन.">आधुनिक बाह्य डिझाईन व 3D व्हिज्युअलायझेशन.</p></article>
-<article class="service"><i>▤</i><h3 data-en="Estimate & Blueprint" data-mr="इस्टिमेट व ब्लूप्रिंट">इस्टिमेट व ब्लूप्रिंट</h3><p data-en="Quantity estimates and detailed drawings." data-mr="मटेरियल अंदाज व सविस्तर ड्रॉइंग.">मटेरियल अंदाज व सविस्तर ड्रॉइंग.</p></article>
-<article class="service"><i>✓</i><h3 data-en="Building Permission" data-mr="बांधकाम परवानगी">बांधकाम परवानगी</h3><p data-en="Drawing and documentation assistance." data-mr="नकाशे व आवश्यक कागदपत्रांसाठी मदत.">नकाशे व आवश्यक कागदपत्रांसाठी मदत.</p></article>
-<article class="service"><i>▦</i><h3 data-en="Plotting Layout" data-mr="प्लॉटिंग लेआउट">प्लॉटिंग लेआउट</h3><p data-en="Layout planning and plot development drawings." data-mr="लेआउट नियोजन व प्लॉटिंग ड्रॉइंग.">लेआउट नियोजन व प्लॉटिंग ड्रॉइंग.</p></article>
-<article class="service"><i>▰</i><h3 data-en="Construction & Turnkey" data-mr="बांधकाम व टर्नकी प्रोजेक्ट">बांधकाम व टर्नकी प्रोजेक्ट</h3><p data-en="Construction execution and project supervision." data-mr="बांधकाम अंमलबजावणी व प्रोजेक्ट देखरेख.">बांधकाम अंमलबजावणी व प्रोजेक्ट देखरेख.</p></article>
-</div></section>
-<section id="gallery" class="section projects">
-  <div class="section-head">
-    <h2>Our Project Gallery</h2>
-    <p>AD Infrastructure – Our Construction Work</p>
-  </div>
+<header>
+<a class="brand" href="#home">
+<img src="assets/Logo%20(2).png" alt="AD Infrastructure Logo">
+<span><strong>AD INFRASTRUCTURE</strong><small>DESIGN SERVICES</small></span>
+</a>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About Us</a>
+<a href="#services">Our Services</a>
+<a href="#ongoing">Ongoing Project</a>
+<a href="#completed">Completed Project</a>
+<a href="#gallery">3D Elevation Gallery</a>
+<a href="#career">Career</a>
+<a href="#contact">Contact Us</a>
+</nav>
+</header>
 
-  <div class="project-grid">
-    <img src="assets/IMG-20200113-WA0015.jpg" alt="Project 1">
-    <img src="assets/IMG-20200113-WA0016.jpg" alt="Project 2">
-    <img src="assets/IMG-20200113-WA0017.jpg" alt="Project 3">
-    <img src="assets/IMG_20200112_102920.jpg" alt="Project 4">
-    <img src="assets/IMG_20200224_153113.jpg" alt="Project 5">
-    <img src="assets/IMG_20200303_182515.jpg" alt="Project 6">
-    <img src="assets/IMG_20200307_165049.jpg" alt="Project 7">
-    
-    
-  </div>
+<main>
+<section class="hero" id="home">
+<div class="hero-content">
+<p class="eyebrow">PLAN • DESIGN • BUILD • DELIVER</p>
+<h1>Your Dream Home.<br>Built with Confidence.</h1>
+<p>Planning, Architectural Design, 3D Elevation and Quality Construction.</p>
+<a class="btn" href="#contact">Start Your Project</a>
+</div>
 </section>
-  <section class="section projects" id="projects"><div class="section-head"><p class="eyebrow">SELECTED WORK</p><h2 data-en="Project Gallery" data-mr="प्रोजेक्ट गॅलरी">प्रोजेक्ट गॅलरी</h2><p data-en="A glimpse of our design and presentation work." data-mr="आमच्या डिझाईन आणि प्रेझेंटेशन कामाची झलक.">आमच्या डिझाईन आणि प्रेझेंटेशन कामाची झलक.</p></div><div class="project-grid"><figure><img src="assets/muktai-project.png" alt="Muktai residential project"><figcaption><b>मुक्ताई – Residential Project</b><span>3D Elevation & Project Presentation</span></figcaption></figure><figure><img src="assets/project-showcase.png" alt="AD Infrastructure house design showcase"><figcaption><b>Residential Design Showcase</b><span>Planning · Design · Construction</span></figcaption></figure></div><p class="small-note">टीप: गॅलरीतील फोटो हे निवडक डिझाईन/प्रेझेंटेशन नमुने आहेत. अधिक प्रोजेक्ट फोटो नंतर जोडता येतील.</p></section>
-<section class="contact" id="contact"><div><p class="eyebrow">LET’S BUILD TOGETHER</p><h2 data-en="Have a project in mind?" data-mr="तुमचा बांधकाम प्रोजेक्ट सुरू करायचा आहे?">तुमचा बांधकाम प्रोजेक्ट सुरू करायचा आहे?</h2><p data-en="Contact us to discuss your requirements." data-mr="तुमच्या गरजांबद्दल चर्चा करण्यासाठी आजच संपर्क साधा.">तुमच्या गरजांबद्दल चर्चा करण्यासाठी आजच संपर्क साधा.</p></div><div class="contact-card"><b>AD INFRASTRUCTURE AND DESIGN SERVICES</b><p>📍 <p> Aarya Complex, Near Maharashtra Gramin Bank, Kolsur Road, Turori,<br>Tal. Omerga, Dist. Dharashiv - 413606</p><p>✉ projects.adinfra@gmail.com</p><p>☎ +91 99223 58734</p><div class="contact-actions"><a class="btn primary" href="https://wa.me/919922358734" target="_blank" rel="noopener">WhatsApp</a><a class="btn outline" href="mailto:projects.adinfra@gmail.com">Email Us</a></div></div></section>
-</main><footer><span>© <span id="year"></span> AD Infrastructure and Design Services. All rights reserved.</span><span>Turori · Omerga · Dharashiv</span></footer><a class="wa-float" href="https://wa.me/919922358734" target="_blank" rel="noopener" aria-label="WhatsApp">✆</a><script src="script.js"></script>
-</body></html>
+
+<section class="about" id="about">
+<div class="section-title"><p>WHO WE ARE</p><h2>About AD Infrastructure</h2></div>
+<p>AD Infrastructure and Design Services provides integrated planning, design and construction solutions. Our aim is to turn your vision into a thoughtfully designed and quality-built space.</p>
+</section>
+
+<section id="services">
+<div class="section-title"><p>WHAT WE DO</p><h2>Our Services</h2></div>
+<div class="services-grid">
+<div class="service"><h3>Planning & Design</h3><p>Residential and commercial planning.</p></div>
+<div class="service"><h3>3D Elevation</h3><p>Modern exterior concepts and visualization.</p></div>
+<div class="service"><h3>Estimate & Blueprint</h3><p>Detailed drawings and project estimates.</p></div>
+<div class="service"><h3>Building Permission</h3><p>Building permission drawing assistance.</p></div>
+<div class="service"><h3>Construction</h3><p>Quality and durable construction services.</p></div>
+<div class="service"><h3>Turnkey Projects</h3><p>Complete project management solutions.</p></div>
+</div>
+</section>
+
+<section class="about" id="ongoing">
+<div class="section-title"><p>OUR WORK</p><h2>Ongoing Projects</h2></div>
+<div class="project-grid"><div class="project">Ongoing Project 01</div><div class="project">Ongoing Project 02</div><div class="project">Ongoing Project 03</div></div>
+</section>
+
+<section id="completed">
+<div class="section-title"><p>OUR EXPERIENCE</p><h2>Completed Projects</h2></div>
+<div class="project-grid"><div class="project">Completed Project 01</div><div class="project">Completed Project 02</div><div class="project">Completed Project 03</div></div>
+</section>
+
+<section class="gallery" id="gallery">
+<div class="section-title"><p>DESIGN COLLECTION</p><h2>3D Elevation Gallery</h2></div>
+<p class="gallery-note">Our selected 3D elevation designs will be displayed here.</p>
+</section>
+
+<section class="career" id="career">
+<div class="section-title"><p>JOIN OUR TEAM</p><h2>Career Opportunities</h2></div>
+<p>Interested in working with AD Infrastructure? Contact us to explore opportunities.</p>
+<a class="btn" href="#contact">Contact Us</a>
+</section>
+
+<section id="contact">
+<div class="section-title"><p>GET IN TOUCH</p><h2>Contact Us</h2></div>
+<p><strong>AD Infrastructure and Design Services</strong></p>
+<p>Aarya Complex, Near Maharashtra Gramin Bank, Kolsur Road, Turori, Tal. Omerga, Dist. Dharashiv – 413606.</p>
+<p>Email: projects.adinfra@gmail.com</p>
+<p>Contact: 9922358734</p>
+<a class="btn" href="https://wa.me/919922358734">WhatsApp Us</a>
+</section>
+</main>
+
+<footer>
+<p>© 2026 AD Infrastructure and Design Services. All Rights Reserved.</p>
+</footer>
+</body>
+</html>
