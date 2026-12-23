@@ -209,7 +209,29 @@ button,
     font-size: 8px !important;
     letter-spacing: 1.5px !important;
   }
+/* HERO BANNER IMAGE SIZE FIX */
+.hero-banner {
+  width: 100%;
+  max-width: 620px;
+  margin: 20px auto;
+}
 
+.hero-banner img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+@media (max-width: 768px) {
+  .hero-banner {
+    max-width: 100%;
+  }
+
+  .hero-banner img {
+    height: 240px;
+  }
+}
   .topbar button {
     flex-shrink: 0 !important;
   }
