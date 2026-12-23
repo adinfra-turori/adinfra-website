@@ -97,17 +97,38 @@ html[lang="mr"] .about-marathi {
     height: 90px;
   }
 .leadership-grid {
-    display: flex;
-    justify-content: center;
-    align-items: flex-start;
-    gap: 25px;
-    flex-wrap: nowrap;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  flex-wrap: nowrap;
 }
 
 .leader-card {
-    width: 150px;
-    text-align: center;
-}}</style>
+  width: 180px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.leader-card img {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+@media (max-width: 600px) {
+  .leadership-grid {
+    gap: 15px;
+  }
+  .leader-card {
+    width: 145px;
+  }
+  .leader-card img {
+    width: 140px;
+    height: 140px;
+  }
+}
 </head>
 <body>
 
@@ -299,9 +320,11 @@ About Us</a>
 </footer>
 <script>
 function setLanguage(lang) {
-  document.querySelectorAll('[data-en]').forEach(el => {
-    el.textContent = el.getAttribute('data-' + lang);
-  });
+document.querySelectorAll('[data-en]').forEach(el => {
+    if (!el.querySelector('img')) {
+        el.textContent = el.getAttribute('data-' + lang);
+    }
+});
 
   document.documentElement.lang = lang;
 }
