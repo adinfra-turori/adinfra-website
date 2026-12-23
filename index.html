@@ -72,16 +72,22 @@ About Us</a>
 <a href="#gallery">3D Elevation Gallery</a>
 <a href="#career">Career</a>
 <a href="#contact">Contact Us</a>
-</nav>
+<div class="language-switch">
+  <button onclick="setLanguage('en')">ENGLISH</button>
+  <button onclick="setLanguage('mr')">मराठी</button>
+</div></nav>
 </header>
 
 <main>
 <section class="hero" id="home">
 <div class="hero-content">
-<p class="eyebrow">PLAN • DESIGN • BUILD • DELIVER</p>
-<h1>Your Dream Home.<br>Built with Confidence.</h1>
-<p>Planning, Architectural Design, 3D Elevation and Quality Construction.</p>
-<a class="btn" href="#contact">Start Your Project</a>
+<p class="eyebrow" data-en="PLAN • DESIGN • BUILD • DELIVER" data-mr="नियोजन • डिझाइन • बांधकाम • हँड -ओव्हरी">PLAN • DESIGN • BUILD • DELIVER</p>
+
+<h1 data-en="Your Dream Home. Built with Confidence." data-mr="तुमच्या स्वप्नातील घर. विश्वासाने साकार.">Your Dream Home. Built with Confidence.</h1>
+
+<p data-en="Planning, Architectural Design, 3D Elevation and Quality Construction." data-mr="प्लॅनिंग, वास्तुशिल्प डिझाइन, 3D एलिव्हेशन आणि दर्जेदार बांधकाम.">Planning, Architectural Design, 3D Elevation and Quality Construction.</p>
+
+<a class="btn" href="#contact" data-en="Start Your Project" data-mr="तुमचा प्रकल्प सुरू करा">Start Your Project</a>
 </div>
 <div class="hero-banner">
   <img src="assets/a_crisp_highly_detailed_colorful_promotional_pos.png" alt="AD Infrastructure 3D Elevation">
@@ -98,6 +104,7 @@ About Us</a>
   </div>
 
   <div class="about-content">
+    <div class="about-english">
 
     <p>
       AD Infrastructure and Design Services is a professional construction and design firm committed to delivering quality construction, innovative architectural planning and reliable infrastructure solutions.
@@ -131,7 +138,7 @@ About Us</a>
     <h3 class="about-tagline">
       AD Infrastructure – Your Dream Home, Your Land, Your Choice of Design.
     </h3>
-
+</div>
     <div class="about-marathi">
       <h2>आमच्याविषयी</h2>
       <h3>AD INFRASTRUCTURE AND DESIGN SERVICES</h3>
@@ -220,5 +227,13 @@ About Us</a>
 <footer>
 <p>© 2026 AD Infrastructure and Design Services. All Rights Reserved.</p>
 </footer>
-</body>
+<script>
+function setLanguage(lang) {
+  document.querySelectorAll('[data-en]').forEach(el => {
+    el.textContent = el.getAttribute('data-' + lang);
+  });
+
+  document.documentElement.lang = lang;
+}
+</script></body>
 </html>
