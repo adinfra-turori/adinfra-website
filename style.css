@@ -28,3 +28,52 @@
     grid-template-columns: repeat(2, 1fr);
   }
 }
+/* AD INFRA - THEME AND HEADER UPDATE */
+
+:root {
+  --orange: #e85d18;
+  --dark: #20252b;
+  --gray: #343b43;
+  --pale: #fffaf4;
+  --white: #ffffff;
+}
+
+/* Main Header Company Name */
+.brand b {
+  font-size: 25px !important;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.brand span {
+  font-size: 13px;
+}
+
+/* Address - Clear and Dark */
+.hero-card p,
+.contact-card p,
+footer p {
+  color: #20252b !important;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.9;
+}
+
+/* Clean Professional Theme */
+body {
+  background: #fffaf4;
+  color: #20252b;
+}
+
+header {
+  background: #ffffff;
+}
+
+.hero {
+  background: #20252b;
+}
+
+button,
+.btn-primary {
+  background: #e85d18;
+}
