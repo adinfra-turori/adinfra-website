@@ -140,3 +140,23 @@ button,
 .btn-primary {
   background: #e85d18;
 }
+/* PREMIUM AD INFRA BRAND TYPOGRAPHY */
+
+.brand b {
+  font-family: 'DM Sans', sans-serif !important;
+  font-size: 29px !important;
+  font-weight: 800 !important;
+  letter-spacing: 1.2px !important;
+  line-height: 1.15 !important;
+  color: #252a30 !important;
+  text-transform: uppercase;
+}
+
+.brand span {
+  font-family: 'DM Sans', sans-serif !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  letter-spacing: 4px !important;
+  color: #e85d18 !important;
+  text-transform: uppercase;
+}
