@@ -315,17 +315,6 @@ nav a {
   font-weight: 800;
   letter-spacing: 0.3px;
 }
-/* DARK NAVY NAVIGATION BAR */
-nav {
-  background-color: #0B1F3A;
-  padding: 14px 20px;
-  border-radius: 6px;
-}
-
-nav a {
-  color: #FFFFFF;
-  font-weight: 800;
-}
 
 nav a:hover {
   color: #FF8C00;
