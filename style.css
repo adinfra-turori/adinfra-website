@@ -330,31 +330,3 @@ nav a {
 nav a:hover {
   color: #FF8C00;
 }
-/* FULL HEADER NAVY BLUE BACKGROUND */
-header {
-  background-color: #0B1F3A;
-  width: 100%;
-  padding: 15px 20px;
-}
-
-/* LOGO AND COMPANY NAME */
-header .logo,
-header .logo img {
-  background: transparent;
-}
-
-/* MAIN NAVIGATION */
-nav {
-  background: transparent;
-  width: 100%;
-}
-
-nav a {
-  color: #FFFFFF !important;
-  font-size: 17px;
-  font-weight: 800;
-}
-
-nav a:hover {
-  color: #FF8C00 !important;
-}
