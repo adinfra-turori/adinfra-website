@@ -399,3 +399,62 @@ header nav a:hover {
     grid-template-columns: 1fr;
   }
 }
+
+/* FIX ONGOING PROJECT CARDS */
+
+#ongoing .project-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 25px !important;
+  width: 100%;
+}
+
+#ongoing .project {
+  display: block !important;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  overflow: hidden;
+  padding: 0 0 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #dddddd;
+  text-align: left;
+}
+
+#ongoing .project img {
+  display: block;
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  transform: none;
+}
+
+#ongoing .project h3 {
+  margin: 15px;
+  color: #34495E;
+  font-size: 20px;
+}
+
+#ongoing .project p {
+  margin: 8px 15px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #444444;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 850px) {
+  #ongoing .project-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 550px) {
+  #ongoing .project-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
