@@ -72,7 +72,70 @@ header {
 .hero {
   background: #20252b;
 }
+/* FINAL LIGHT THEME FIX */
 
+body {
+  background: #fffaf4 !important;
+  color: #252525 !important;
+}
+
+/* Header */
+.topbar {
+  background: #ffffff !important;
+  padding: 15px 5% !important;
+}
+
+.brand img {
+  width: 72px !important;
+  height: 72px !important;
+  object-fit: contain;
+}
+
+.brand b {
+  font-size: 28px !important;
+  font-weight: 800 !important;
+  color: #242424 !important;
+}
+
+.brand span {
+  font-size: 13px !important;
+  color: #e85d18 !important;
+  font-weight: 700 !important;
+}
+
+/* Hero Light Background */
+.hero {
+  background: #fffaf4 !important;
+  color: #252525 !important;
+}
+
+.hero-copy h1,
+.hero-copy p,
+.hero-copy span {
+  color: #252525 !important;
+}
+
+.hero-copy .eyebrow {
+  color: #e85d18 !important;
+}
+
+/* Contact Card */
+.hero-card {
+  background: #ffffff !important;
+  color: #252525 !important;
+}
+
+.hero-card p,
+.hero-card h2,
+.hero-card h3 {
+  color: #252525 !important;
+}
+
+/* Buttons */
+.btn-primary {
+  background: #e85d18 !important;
+  color: #ffffff !important;
+}
 button,
 .btn-primary {
   background: #e85d18;
