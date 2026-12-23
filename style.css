@@ -319,3 +319,27 @@ nav a {
 nav a:hover {
   color: #FF8C00;
 }
+/* FULL HEADER NAVY BLUE WITH GOLDEN BORDER */
+header {
+  background: #0B1F3A !important;
+  width: 100%;
+  border-bottom: 5px solid #D4AF37;
+  padding: 15px 20px;
+  box-sizing: border-box;
+}
+
+/* LOGO AREA */
+header img {
+  background: transparent;
+}
+
+/* MENU TEXT WHITE */
+header nav a {
+  color: #FFFFFF !important;
+  font-weight: 800;
+}
+
+/* MENU HOVER GOLDEN */
+header nav a:hover {
+  color: #FFD700 !important;
+}
