@@ -309,3 +309,9 @@ button,
     height: 360px;
   }
 }
+/* NAVIGATION MENU FONT */
+nav a {
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: 0.3px;
+}
