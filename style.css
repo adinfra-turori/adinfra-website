@@ -286,3 +286,26 @@ button,
     height: 240px;
   }
 }
+.hero-banner {
+  width: 100%;
+  max-width: 100%;
+  margin: 15px auto;
+  text-align: center;
+}
+
+.hero-banner img {
+  width: 100%;
+  max-width: 900px;
+  height: 480px;
+  object-fit: contain;
+  display: block;
+  margin: auto;
+  border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+  .hero-banner img {
+    width: 100%;
+    height: 360px;
+  }
+}
