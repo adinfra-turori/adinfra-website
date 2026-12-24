@@ -493,3 +493,11 @@ header nav a:hover {
   color: #EF6B24;
   font-weight: 700;
 }
+.about-marathi .about-belief {
+  text-align: center;
+  color: #EF6B24;
+  font-weight: 700;
+  margin-top: 45px;
+  margin-bottom: 15px;
+  width: 100%;
+}
