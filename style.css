@@ -555,3 +555,14 @@ header nav a:hover {
   margin-top: 25px;
   margin-bottom: 50px;
 }
+.about-belief {
+  display: block;
+  width: 100%;
+  text-align: center !important;
+  color: #D2691E !important;
+  font-weight: 700 !important;
+  font-size: 17px;
+  margin-top: 45px !important;
+  margin-bottom: 35px !important;
+  line-height: 1.7;
+}
