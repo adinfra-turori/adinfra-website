@@ -594,7 +594,7 @@ const grid = document.getElementById("constructionGrid");
 
 constructionPhotos.forEach(photo => {
   const img = document.createElement("img");
-  img.src = "assets/" + encodeURIComponent(photo);
+  img.src = encodeURIComponent(photo);
   img.alt = "AD Infrastructure Construction Work";
   img.loading = "lazy";
   grid.appendChild(img);
