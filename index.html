@@ -446,9 +446,8 @@ About Us</a>
     Explore our construction projects, quality workmanship and completed work.
   </p>
 
-  <div class="construction-grid">
-    <!-- Construction photos will be added here -->
-  </div>
+  <div class="construction-grid" id="constructionGrid">
+</div>
 </section>
 >
 
@@ -521,5 +520,85 @@ document.querySelectorAll('[data-en]').forEach(el => {
 
   document.documentElement.lang = lang;
 }
-</script></body>
+</script>
+<script>
+const constructionPhotos = [
+"WhatsApp Image 2026-12-24 at 3.18.18 PM.jpeg",
+"WhatsApp Image 2026-12-24 at 3.18.28 PM.jpeg",
+"WhatsApp Image 2026-12-24 at 3.30.13 PM.jpeg",
+"WhatsApp Image 2026-12-24 at 3.30.14 PM.jpeg",
+"WhatsApp Image 2026-12-24 at 3.30.15 PM.jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.04 PM.jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.05 PM.jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.06 PM (1).jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.06 PM.jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.07 PM.jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.08 PM (1).jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.08 PM.jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.09 PM (1).jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.09 PM.jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.10 PM (1).jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.10 PM.jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.11 PM (1).jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.11 PM.jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.12 PM.jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.13 PM.jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.14 PM (1).jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.14 PM.jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.15 PM (1).jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.15 PM.jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.16 PM (1).jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.16 PM.jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.17 PM.jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.18 PM (1).jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.18 PM.jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.19 PM (1).jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.19 PM.jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.20 PM (1).jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.20 PM.jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.21 PM (1).jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.21 PM.jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.22 PM.jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.23 PM (1).jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.23 PM (2).jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.23 PM.jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.24 PM (1).jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.24 PM.jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.25 PM (1).jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.25 PM.jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.26 PM.jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.27 PM.jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.28 PM (1).jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.28 PM.jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.30 PM (1).jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.30 PM (2).jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.30 PM.jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.31 PM (1).jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.31 PM.jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.32 PM (1).jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.32 PM.jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.33 PM.jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.34 PM (1).jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.34 PM.jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.35 PM.jpeg",
+"WhatsApp Image 2026-12-24 at 3.31.36 PM.jpeg",
+"WhatsApp Image 2026-12-24 at 3.33.13 PM (1).jpeg",
+"WhatsApp Image 2026-12-24 at 3.33.13 PM.jpeg",
+"WhatsApp Image 2026-12-24 at 3.33.14 PM (1).jpeg",
+"WhatsApp Image 2026-12-24 at 3.33.14 PM.jpeg",
+"WhatsApp Image 2026-12-24 at 3.33.15 PM.jpeg",
+"WhatsApp Image 2026-12-24 at 3.33.16 PM.jpeg"
+];
+
+const grid = document.getElementById("constructionGrid");
+
+constructionPhotos.forEach(photo => {
+  const img = document.createElement("img");
+  img.src = "assets/" + encodeURIComponent(photo);
+  img.alt = "AD Infrastructure Construction Work";
+  img.loading = "lazy";
+  grid.appendChild(img);
+});
+</script>
+</body>
 </html>
