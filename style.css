@@ -699,3 +699,56 @@ background: #f5f5f5;
   display: block;
   margin: 15px auto;
 }
+
+/* FLOATING SOCIAL MEDIA ICONS */
+
+.floating-social {
+  position: fixed;
+  right: 20px;
+  bottom: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  z-index: 9999;
+}
+
+.floating-social a {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  transition: transform 0.3s ease;
+}
+
+.floating-social a:hover {
+  transform: scale(1.12);
+}
+
+.floating-social svg {
+  width: 29px;
+  height: 29px;
+}
+
+.floating-whatsapp {
+  background: #25D366;
+}
+
+.floating-instagram {
+  background: #E1306C;
+}
+
+@media (max-width: 550px) {
+  .floating-social {
+    right: 12px;
+    bottom: 18px;
+  }
+
+  .floating-social a {
+    width: 46px;
+    height: 46px;
+  }
+}
