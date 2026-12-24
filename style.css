@@ -537,3 +537,21 @@ header nav a:hover {
   margin-top: 60px;
   margin-bottom: 30px;
 }
+/* ABOUT SECTION TEXT SPACING */
+
+.about-belief {
+  text-align: center;
+  color: #D2691E;
+  font-weight: bold;
+  margin-top: 45px;
+  margin-bottom: 35px;
+  line-height: 1.7;
+}
+
+.about-tagline {
+  text-align: center;
+  color: #D2691E;
+  font-weight: bold;
+  margin-top: 25px;
+  margin-bottom: 50px;
+}
