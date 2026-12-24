@@ -488,3 +488,8 @@ header nav a:hover {
     grid-template-columns: 1fr;
   }
 }
+.about-marathi .about-belief {
+  text-align: center;
+  color: #EF6B24;
+  font-weight: 700;
+}
