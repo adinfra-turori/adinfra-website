@@ -497,14 +497,67 @@ About Us</a>
 <a class="btn" href="#contact">Contact Us</a>
 </section>
 
+
 <section id="contact">
-<div class="section-title"><p>GET IN TOUCH</p><h2>Contact Us</h2></div>
-<p><strong>AD Infrastructure and Design Services</strong></p>
-<p>Aarya Complex, Near Maharashtra Gramin Bank, Kolsur Road, Turori, Tal. Omerga, Dist. Dharashiv – 413606.</p>
-<p>Email: projects.adinfra@gmail.com</p>
-<p>Contact: 9922358734</p>
-<a class="btn" href="https://wa.me/919922358734">WhatsApp Us</a>
+  <div class="section-title">
+    <p>GET IN TOUCH</p>
+    <h2>Contact Us</h2>
+  </div>
+
+  <p><strong>AD Infrastructure and Design Services</strong></p>
+
+  <p>
+    Aarya Complex, Near Maharashtra Gramin Bank,
+    Kolsur Road, Turori, Tal. Omerga,
+    Dist. Dharashiv – 413606.
+  </p>
+
+  <p>Email: projects.adinfra@gmail.com</p>
+  <p>Contact: 9922358734</p>
+
+  <div class="contact-links">
+    <a class="btn" href="https://wa.me/919922358734" target="_blank">
+      WhatsApp Us
+    </a>
+
+    <a class="btn"
+       href="https://www.google.com/maps/search/?api=1&query=Aarya+Complex+Near+Maharashtra+Gramin+Bank+Turori+Omerga+Dharashiv"
+       target="_blank">
+      Google Maps
+    </a>
+
+    <a class="btn"
+       href="https://www.instagram.com/adinfra_official/"
+       target="_blank">
+      Instagram
+    </a>
+  </div>
+
+  <div class="contact-qr">
+    <h3>Save Our Contact</h3>
+    <p>Scan QR Code to Save AD Infrastructure Contact</p>
+    <img id="contactQR" alt="AD Infrastructure Contact QR Code">
+
+    <script>
+      const vCard = [
+        "BEGIN:VCARD",
+        "VERSION:3.0",
+        "N:Lugade;Rahul Dnyaneshwar;;;",
+        "FN:Mr. Rahul Dnyaneshwar Lugade",
+        "ORG:AD Infrastructure and Design Services",
+        "TEL;TYPE=CELL:+919922358734",
+        "EMAIL:projects.adinfra@gmail.com",
+        "ADR;TYPE=WORK:;;Aarya Complex, Near Maharashtra Gramin Bank, Kolsur Road;Turori;Maharashtra;413606;India",
+        "END:VCARD"
+      ].join("\n");
+
+      document.getElementById("contactQR").src =
+        "https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=" +
+        encodeURIComponent(vCard);
+    </script>
+  </div>
 </section>
+
 </main>
 
 <footer>
