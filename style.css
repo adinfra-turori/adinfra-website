@@ -528,3 +528,12 @@ header nav a:hover {
   margin-top: 20px;
   margin-bottom: 30px;
 }
+.about-english .about-tagline {
+  display: block;
+  width: 100%;
+  text-align: center;
+  color: #EF6B24;
+  font-weight: 700;
+  margin-top: 60px;
+  margin-bottom: 30px;
+}
