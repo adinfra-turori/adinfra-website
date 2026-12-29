@@ -758,15 +758,7 @@ background: #f5f5f5;
   }
 }
 
-/* MOBILE HEADER AND LANGUAGE FIX */
 
-@media (max-width: 768px) {
-
-  header {
-    height: auto !important;
-    min-height: 0 !important;
-    padding: 12px 10px !important;
-  }
 
   header nav {
     height: auto !important;
@@ -785,4 +777,51 @@ background: #f5f5f5;
     margin: 8px auto !important;
   }
 
+}
+
+/* AD INFRA - MOBILE HEADER FIX */
+@media (max-width: 600px) {
+
+  .topbar {
+    height: auto !important;
+    min-height: 70px !important;
+    padding: 8px 10px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 6px !important;
+  }
+
+  .brand {
+    flex: 1 !important;
+    min-width: 0 !important;
+    gap: 6px !important;
+  }
+
+  .brand img {
+    width: 42px !important;
+    height: 42px !important;
+  }
+
+  .brand b {
+    font-size: 15px !important;
+    line-height: 1.2 !important;
+  }
+
+  .brand small,
+  .brand span {
+    font-size: 7px !important;
+    letter-spacing: 1px !important;
+  }
+
+  .topbar .lang,
+  .topbar .menu {
+    flex-shrink: 0 !important;
+    padding: 7px 9px !important;
+    font-size: 12px !important;
+  }
+
+  .topbar nav {
+    top: 70px !important;
+  }
 }
