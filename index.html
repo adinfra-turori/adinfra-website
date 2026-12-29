@@ -43,7 +43,28 @@ footer{background:#263238;color:white;text-align:center;padding:25px}
 header{justify-content:center}
 nav{justify-content:center;margin-top:12px;gap:10px}
 nav a{font-size:12px}
-.hero{padding:75px 7%;min-height:420px}
+.hero{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  justify-content:center;
+  min-height:auto;
+  padding:35px 6%;
+  gap:20px;
+}
+.hero-content{
+  width:100%;
+  max-width:100%;
+}
+.hero-banner{
+  width:100%;
+}
+.hero-banner img{
+  width:100%;
+  height:auto;
+  max-width:100%;
+  object-fit:contain;
+}
 .services-grid,.project-grid{grid-template-columns:repeat(2,1fr)}
 }
 @media(max-width:500px){
